@@ -1,1 +1,10 @@
+import subprocess as s
 
+ip = input("Enter Ip address: ")
+port = input("Enter ports to scan: ")
+ch = input("Enter For \n 1 TCP scan: \n 2 SYN scan: ")
+
+if ch == 1 :
+    s.run(["nmap", ip , "-p" , port , "-sT" , "-sV" , "-O"])
+else:
+    s.run(["nmap", ip , "-p" , port , "-sS" , "-sV" , "-O"])
