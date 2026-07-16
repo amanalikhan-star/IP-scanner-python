@@ -1,0 +1,2 @@
+To grasp the basic concept of an IP scanner. This pyhton script is similar to the command on linux as : nmap (any Ip) 127.0.0.0 -p 1-65535 (ports to scan) -sT -sV -O (to fetch the operating system of target device)
+My script consists of similar functionalities and such that more can be added according to use case but the task in this case is much more automated.
